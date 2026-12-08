@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration | 42's Little Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="landing-page">
+        <div class="diary-card register-card">
+
+            <p class="small-label">PAGE 01 · LET'S GET STARTED</p>
+
+            <h1 class="register-title">Dear 42,</h1>
+
+            <p class="subtitle">
+                Before we begin our little journey,<br>
+                tell us a little about yourself!
+            </p>
+
+            <form id="registerForm">
+
+                <label for="nickname">YOUR NICKNAME</label>
+                <input
+                    type="text"
+                    id="nickname"
+                    placeholder="What should we call you?"
+                    maxlength="20"
+                    required
+                >
+
+                <label for="username">YOUR X USERNAME</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="@yourusername"
+                    maxlength="30"
+                    required
+                >
+
+                <button type="submit">START MY JOURNEY →</button>
+
+            </form>
+
+            <p class="footer">
+                YOUR LITTLE JOURNEY STARTS HERE ♡
+            </p>
+
+        </div>
+    </main>
+
+    <script src="js/register.js"></script>
+</body>
+</html>

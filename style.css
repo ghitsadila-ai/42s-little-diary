@@ -1,0 +1,1874 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #dceefa;
+    color: #29496a;
+    min-height: 100vh;
+}
+
+.landing-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background:
+        radial-gradient(circle at 15% 20%, #ffffff 0 3px, transparent 4px),
+        radial-gradient(circle at 85% 75%, #ffffff 0 4px, transparent 5px),
+        #dceefa;
+    background-size: 75px 75px;
+}
+
+.diary-card {
+    width: 100%;
+    max-width: 520px;
+    min-height: 650px;
+    padding: 65px 35px 35px;
+    text-align: center;
+    background: #fffefa;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    box-shadow: 12px 14px 0 #a9c9e3;
+    position: relative;
+}
+
+.diary-card::before {
+    content: "✦";
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    font-size: 25px;
+    color: #8bb8dc;
+}
+
+.diary-card::after {
+    content: "♡";
+    position: absolute;
+    bottom: 20px;
+    right: 25px;
+    font-size: 28px;
+    color: #8bb8dc;
+}
+
+.small-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #779bbd;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 10vw, 68px);
+    line-height: 1.05;
+    color: #426b91;
+    margin-bottom: 22px;
+}
+
+.subtitle {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #7894ad;
+}
+
+.decoration {
+    font-size: 27px;
+    margin: 35px 0;
+    color: #83afd4;
+    letter-spacing: 12px;
+}
+
+.welcome {
+    font-family: 'Playfair Display', serif;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #577a9b;
+    margin-bottom: 35px;
+}
+
+button {
+    border: none;
+    background: #6f9fc7;
+    color: white;
+    padding: 16px 35px;
+    border-radius: 30px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #426b91;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 12px #b5cfe3;
+}
+
+.footer {
+    margin-top: 55px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #a0b5c8;
+}
+
+@media (max-width: 480px) {
+    .diary-card {
+        min-height: 580px;
+        padding: 60px 22px 30px;
+    }
+}
+
+/* REGISTRATION PAGE */
+
+.register-card {
+    min-height: 650px;
+}
+
+.register-title {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+#registerForm {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-top: 35px;
+}
+
+#registerForm label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #779bbd;
+    margin: 18px 0 9px;
+}
+
+#registerForm input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #c5dbea;
+    border-radius: 8px;
+    background: #f4f9fd;
+    outline: none;
+    font-family: inherit;
+    font-size: 13px;
+    color: #426b91;
+}
+
+#registerForm input:focus {
+    border-color: #6f9fc7;
+    box-shadow: 0 0 0 3px #dceefa;
+}
+
+#registerForm button {
+    margin-top: 30px;
+    width: 100%;
+}
+
+/* 42 PASSPORT */
+
+.passport-page {
+    min-height: 100vh;
+    padding: 55px 20px;
+    background: #e7f3fc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.passport-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #426b91;
+    margin: 15px 0;
+}
+
+.passport-heading > p:last-child {
+    color: #7894ad;
+    font-size: 13px;
+}
+
+.passport-card {
+    width: 100%;
+    max-width: 700px;
+    margin-top: 45px;
+    padding: 25px;
+    background: #d5e9f8;
+    border: 5px double #7099bb;
+    border-radius: 12px;
+    box-shadow: 8px 9px 0 #adc9e0;
+    text-align: left;
+    color: #426b91;
+}
+
+.passport-top,
+.passport-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 9px;
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+.passport-content {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 35px 10px;
+}
+
+.passport-symbol {
+    width: 170px;
+    min-height: 170px;
+    flex-shrink: 0;
+    border: 2px dashed #83a9c9;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: #eaf5fc;
+}
+
+.globe {
+    font-size: 65px;
+}
+
+.passport-symbol p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.passport-info {
+    flex: 1;
+}
+
+.passport-label {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.info-label {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #7599b8;
+    margin-top: 17px;
+}
+
+.passport-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-top: 5px;
+    overflow-wrap: anywhere;
+}
+
+.passport-info h3 {
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-top: 5px;
+}
+
+.journey-text {
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-top: 25px;
+    font-weight: 700;
+}
+
+.passport-bottom {
+    border-top: 1px dashed #83a9c9;
+    padding-top: 18px;
+}
+
+.passport-note {
+    color: #7894ad;
+    font-size: 12px;
+    margin: 35px 0 20px;
+}
+
+@media (max-width: 520px) {
+    .passport-card {
+        padding: 17px;
+    }
+
+    .passport-content {
+        gap: 15px;
+        padding: 25px 0;
+    }
+
+    .passport-symbol {
+        width: 105px;
+        min-height: 105px;
+    }
+
+    .globe {
+        font-size: 40px;
+    }
+
+    .passport-symbol p {
+        font-size: 7px;
+    }
+
+    .passport-info h2 {
+        font-size: 20px;
+    }
+
+    .passport-label {
+        font-size: 14px;
+    }
+
+    .passport-top,
+    .passport-bottom {
+        font-size: 7px;
+    }
+}
+
+/* STAMP COLLECTION */
+
+.stamp-page {
+    min-height: 100vh;
+    padding: 55px 7%;
+    text-align: center;
+    background: #e7f3fc;
+}
+
+.stamp-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: #426b91;
+    margin: 15px 0;
+}
+
+.stamp-header p:last-child {
+    color: #7894ad;
+    font-size: 13px;
+}
+
+.stamp-summary {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    background: #fffefa;
+    border: 2px dashed #a6c7e2;
+    border-radius: 12px;
+}
+
+.stamp-summary p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #7894ad;
+}
+
+.stamp-summary h2 {
+    color: #426b91;
+    font-size: 19px;
+    margin: 12px 0;
+}
+
+.progress-track {
+    height: 10px;
+    background: #e1edf6;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #6f9fc7;
+    transition: width 0.4s;
+}
+
+.stamp-grid {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.stamp-item {
+    padding: 25px 15px;
+    background: #fffefa;
+    border-radius: 10px;
+    border: 2px solid white;
+    box-shadow: 5px 6px 0 #b7d2e8;
+    transition: 0.3s;
+}
+
+.stamp-circle {
+    width: 95px;
+    height: 95px;
+    margin: auto auto 17px;
+    border: 3px dashed #a7c4dc;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: #a7c4dc;
+    background: #f3f8fc;
+}
+
+.stamp-item h3 {
+    font-family: 'Playfair Display', serif;
+    color: #426b91;
+    font-size: 17px;
+}
+
+.stamp-item p {
+    color: #829bb1;
+    font-size: 11px;
+    margin: 8px 0 15px;
+}
+
+.stamp-status {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #9aabba;
+}
+
+.stamp-item.collected {
+    background: #e5f2fb;
+    border: 2px dashed #78a8cf;
+}
+
+.stamp-item.collected .stamp-circle {
+    background: #6f9fc7;
+    border: 3px solid #426b91;
+    color: white;
+    transform: rotate(-8deg);
+}
+
+.stamp-item.collected .stamp-status {
+    color: #426b91;
+    font-weight: 700;
+}
+
+#backToPassport {
+    margin-top: 45px;
+}
+
+@media (max-width: 650px) {
+    .stamp-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    .stamp-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =================================
+   MISSION PAGE - LAYOUT FIX
+================================= */
+
+body.mission-page {
+    min-height: 100vh;
+    padding: 40px 24px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+body.mission-page .diary-card {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 45px;
+    box-sizing: border-box;
+}
+
+.mission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+    margin: 35px auto;
+}
+
+.mission-card {
+    background: #f8f6ef;
+    border: 1px solid #d7e5ed;
+    border-radius: 18px;
+    padding: 25px;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.mission-card h2 {
+    color: #345979;
+    font-size: 22px;
+    margin: 15px 0 8px;
+}
+
+.mission-card p {
+    color: #526b80;
+    margin-bottom: 18px;
+}
+
+.mission-button {
+    width: 100%;
+    max-width: 240px;
+}
+
+@media (max-width: 650px) {
+    body.mission-page .diary-card {
+        padding: 25px 18px;
+    }
+
+    .mission-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   QUIZ PAGE - 42'S LITTLE DIARY
+===================================== */
+
+#questionContainer {
+    background: #f8f6ef;
+    border: 2px solid #d6e5ee;
+    border-radius: 20px;
+    padding: 30px;
+    margin: 30px 0 20px;
+    text-align: center;
+}
+
+#questionText {
+    color: #345979;
+    font-size: 21px;
+    font-weight: bold;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.answer-option {
+    background: #ffffff;
+    color: #345979;
+    border: 2px solid #d6e5ee;
+    border-radius: 12px;
+    font-size: 15px;
+    text-align: left;
+    transition: 0.2s ease;
+}
+
+.answer-option:hover {
+    background: #eaf4fa;
+    border-color: #719bb8;
+}
+
+#questionProgress {
+    color: #6d879d;
+    font-size: 13px;
+    letter-spacing: 2px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+#nextQuestion {
+    background: #527b9b;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#nextQuestion:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#backToMissions {
+    background: transparent;
+    color: #527b9b;
+    border: 1px solid #9bb7ca;
+    border-radius: 30px;
+    padding: 12px 24px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#answerOptions h2 {
+    color: #345979;
+    font-size: 30px;
+}
+
+#answerOptions p {
+    color: #607d93;
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    #questionContainer {
+        padding: 20px 15px;
+    }
+
+    #questionText {
+        font-size: 18px;
+    }
+
+    .answer-option {
+        font-size: 14px;
+    }
+}
+
+/* =================================
+   LETTER STATION
+================================= */
+
+.letter-paper {
+    background: #fffdf5;
+    border: 1px solid #e4d9c3;
+    border-radius: 8px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 0 5px 15px rgba(70, 90, 110, 0.08);
+}
+
+.letter-greeting {
+    color: #527b9b;
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-style: italic;
+    margin-bottom: 18px;
+}
+
+#letterInput {
+    width: 100%;
+    min-height: 250px;
+    resize: vertical;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    background: repeating-linear-gradient(
+        transparent,
+        transparent 35px,
+        #dce6e8 36px
+    );
+    color: #526b80;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    line-height: 36px;
+    padding: 0;
+}
+
+#letterInput::placeholder {
+    color: #aab8c0;
+    font-style: italic;
+}
+
+.letter-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    border-top: 1px dashed #d8d0c1;
+    padding-top: 15px;
+    margin-top: 15px;
+    color: #8296a5;
+    font-size: 12px;
+}
+
+.sealed-letter {
+    background: #fffdf5;
+    border: 1px solid #e4d9c3;
+    border-radius: 15px;
+    padding: 35px 20px;
+    text-align: center;
+    color: #527b9b;
+}
+
+.envelope-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.sealed-letter h2 {
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.letter-stamp {
+    display: inline-block;
+    border: 2px dashed #719bb8;
+    border-radius: 50%;
+    padding: 18px;
+    margin: 20px auto;
+    color: #527b9b;
+    transform: rotate(-8deg);
+    font-weight: bold;
+}
+
+.letter-signature {
+    font-family: Georgia, serif;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+/* =================================
+   STAMP COLLECTION PAGE
+================================= */
+
+body.stamp-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    background: #e7f3fc;
+    font-family: Arial, sans-serif;
+}
+
+.stamp-wrapper {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.stamp-header {
+    text-align: center;
+    margin: 0 0 42px;
+}
+
+.stamp-header h1 {
+    color: #456d8d;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+
+.stamp-header p {
+    color: #829bad;
+    font-size: 14px;
+}
+
+.stamp-progress {
+    background: #fffdf8;
+    border: 2px dashed #b4cbdc;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: 0 auto 42px;
+    padding: 25px;
+    text-align: center;
+}
+
+.stamp-progress .small-label {
+    color: #829bad;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.stamp-progress h2 {
+    color: #456d8d;
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.progress-track {
+    width: 100%;
+    height: 11px;
+    background: #dceaf3;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#stampProgressBar {
+    width: 0%;
+    height: 100%;
+    background: #739bb9;
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+.stamp-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 950px;
+    margin: auto;
+}
+
+.stamp-card {
+    background: #fffefa;
+    border-radius: 15px;
+    padding: 28px 15px;
+    text-align: center;
+    box-shadow: 5px 7px 0 #bfd7e8;
+    border: 1px solid #e5edf2;
+    transition: 0.3s ease;
+}
+
+.stamp-circle {
+    width: 98px;
+    height: 98px;
+    border: 2px dashed #aec6d8;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    color: #a8c1d3;
+    background: #f3f8fc;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.stamp-card h3 {
+    color: #456d8d;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.stamp-card p {
+    color: #829bad;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+.stamp-status {
+    color: #aab5bd;
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.stamp-card.collected {
+    border: 2px solid #91b5cf;
+    background: #fdfdf9;
+}
+
+.stamp-card.collected .stamp-circle {
+    background: #dcecf7;
+    border: 3px solid #719bb8;
+    color: #456d8d;
+    transform: rotate(-8deg);
+}
+
+.stamp-card.collected .stamp-status {
+    color: #527b9b;
+    font-weight: bold;
+}
+
+.stamp-bottom {
+    text-align: center;
+    margin: 50px 0 25px;
+}
+
+.stamp-bottom p {
+    color: #68869d;
+    margin-bottom: 25px;
+}
+
+.stamp-bottom button {
+    background: #527b9b;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 24px;
+    margin: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.stamp-bottom button:hover {
+    background: #345979;
+}
+
+@media (max-width: 700px) {
+
+    .stamp-header h1 {
+        font-size: 30px;
+    }
+
+    .stamp-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .stamp-card {
+        padding: 22px 10px;
+    }
+
+    .stamp-circle {
+        width: 75px;
+        height: 75px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .stamp-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==================================
+   FINAL PASSPORT
+================================== */
+
+.final-passport-page {
+    background: #e7f3fc;
+    min-height: 100vh;
+    padding: 35px 18px;
+    box-sizing: border-box;
+}
+
+.final-wrapper {
+    max-width: 850px;
+    margin: auto;
+}
+
+.final-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.final-heading h1 {
+    color: #426c8d;
+    font-family: Georgia, serif;
+    font-size: 36px;
+    margin: 12px 0;
+}
+
+.final-heading p {
+    color: #7895aa;
+    font-size: 13px;
+}
+
+#finalPassport {
+    background: #e8f3fa;
+    border: 3px solid #789bb6;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 8px 9px 0 #bfd7e8;
+    color: #456d8d;
+    box-sizing: border-box;
+}
+
+.final-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.final-small {
+    letter-spacing: 3px;
+    font-size: 11px;
+}
+
+.final-top h1 {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    margin: 12px 0;
+}
+
+.final-top p:last-child {
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.passport-symbol {
+    font-size: 65px;
+    color: #789bb6;
+}
+
+.final-divider {
+    border-top: 1px dashed #9bb8cc;
+    margin: 25px 0;
+}
+
+.final-identity {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.final-identity p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #829bad;
+}
+
+.final-identity h2 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    margin: 8px 0;
+    overflow-wrap: anywhere;
+}
+
+.final-identity h3 {
+    font-size: 17px;
+    margin: 8px 0;
+}
+
+.final-stamps h3,
+.final-wish h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    letter-spacing: 1px;
+}
+
+.final-stamp-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.final-stamp {
+    text-align: center;
+    opacity: 0.35;
+}
+
+.final-stamp > div {
+    width: 75px;
+    height: 75px;
+    border: 2px dashed #789bb6;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.final-stamp p {
+    font-size: 9px;
+    line-height: 1.5;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+.final-stamp-collected {
+    opacity: 1;
+}
+
+.final-stamp-collected > div {
+    background: #c9e1f0;
+    border: 3px solid #527b9b;
+    transform: rotate(-8deg);
+}
+
+.final-wish {
+    background: #fffdf5;
+    border: 1px solid #e2dcca;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.final-wish p {
+    color: #627e93;
+    font-family: Georgia, serif;
+    font-size: 15px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.final-bottom {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.final-bottom h2 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+.final-bottom p {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.final-actions {
+    text-align: center;
+    margin-top: 35px;
+}
+
+.final-actions button {
+    display: inline-block;
+    margin: 7px;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #527b9b;
+    color: white;
+    cursor: pointer;
+}
+
+.final-actions button:hover {
+    background: #345979;
+}
+
+.final-actions button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.final-note {
+    text-align: center;
+    color: #7895aa;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+@media (max-width: 550px) {
+
+    #finalPassport {
+        padding: 22px 16px;
+    }
+
+    .final-heading h1 {
+        font-size: 28px;
+    }
+
+    .final-top h1 {
+        font-size: 23px;
+    }
+
+    .passport-symbol {
+        font-size: 45px;
+    }
+
+    .final-stamp-grid {
+        grid-template-columns: repeat(2, 1fr);
+        row-gap: 22px;
+    }
+
+    .final-identity h2 {
+        font-size: 20px;
+    }
+}
+#viewFinalPassport {
+    display: block;
+    margin: 30px auto 10px;
+    padding: 15px 30px;
+}
+
+#viewFinalPassport[hidden] {
+    display: none;
+}
+
+/* =================================
+   VINTAGE PASSPORT REDESIGN
+================================= */
+
+.final-passport-page {
+    background: #dceaf2;
+    min-height: 100vh;
+    padding: 45px 20px;
+}
+
+.final-wrapper {
+    max-width: 950px;
+    margin: auto;
+}
+
+.final-heading {
+    color: #294866;
+    text-align: center;
+    margin-bottom: 30px;
+    font-family: Georgia, serif;
+}
+
+#finalPassport {
+    position: relative;
+    background:
+        linear-gradient(135deg, #fffdf5, #f3eddd);
+    border: 8px double #345979;
+    border-radius: 12px;
+    padding: 38px;
+    color: #294866;
+    box-shadow: 0 12px 30px rgba(35, 65, 90, 0.18);
+    overflow: hidden;
+}
+
+#finalPassport::before {
+    content: "42 • TWS • 42 • TWS • 42 • TWS";
+    display: block;
+    text-align: center;
+    color: #8ba1af;
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.final-top {
+    text-align: center;
+    border-bottom: 2px dashed #b6c5c9;
+    padding-bottom: 20px;
+}
+
+.final-top h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    letter-spacing: 7px;
+    color: #294866;
+    margin: 8px 0;
+}
+
+.final-divider {
+    border-top: 1px dashed #a9bbc4;
+    margin: 22px 0;
+}
+
+.final-identity {
+    background: rgba(255,255,255,0.55);
+    border: 1px solid #d6d2c3;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.final-identity p {
+    margin: 10px 0;
+    letter-spacing: 1px;
+}
+
+.final-stamp-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin: 28px 0;
+}
+
+.final-stamp {
+    min-height: 105px;
+    border: 2px dashed #aab8bd;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #b2b9b9;
+    padding: 10px;
+    transform: rotate(-5deg);
+    font-size: 11px;
+}
+
+.final-stamp-collected {
+    border: 3px solid #527b9b;
+    color: #345979;
+    background: rgba(220, 234, 242, 0.5);
+    transform: rotate(-8deg);
+}
+
+.final-wish {
+    background: #fffdf5;
+    border-left: 4px solid #719bb8;
+    padding: 18px;
+    margin-top: 25px;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+
+.final-bottom {
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 2px dashed #b6c5c9;
+    font-family: Georgia, serif;
+    font-style: italic;
+    letter-spacing: 2px;
+}
+
+.final-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.final-actions button {
+    background: #345979;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 13px 25px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    #finalPassport {
+        padding: 22px 14px;
+    }
+
+    .final-stamp-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .final-top h2 {
+        font-size: 27px;
+        letter-spacing: 4px;
+    }
+}
+
+/* VINTAGE TRAVEL LICENSE */
+
+.final-passport-page {
+    background: #dceaf2;
+    min-height: 100vh;
+    padding: 35px 20px;
+    font-family: Georgia, serif;
+}
+
+.final-heading {
+    text-align: center;
+    color: #345979;
+    font-family: Georgia, serif;
+}
+
+.final-subheading {
+    text-align: center;
+    color: #7892a4;
+    letter-spacing: 3px;
+    font-size: 11px;
+    margin-bottom: 30px;
+}
+
+.final-wrapper {
+    max-width: 950px;
+    margin: auto;
+}
+
+#finalPassport {
+    background:
+        radial-gradient(ellipse at 20% 20%, rgba(190,160,105,.12), transparent 45%),
+        radial-gradient(ellipse at 80% 80%, rgba(190,160,105,.12), transparent 45%),
+        #f2e8cb;
+    color: #342d22;
+    border: 3px solid #b9a77f;
+    border-radius: 28px;
+    padding: 20px 30px;
+    box-shadow: 0 8px 25px rgba(40,50,60,.18);
+    overflow: hidden;
+}
+
+.star-border {
+    text-align: center;
+    font-size: 22px;
+    letter-spacing: 9px;
+    color: #28251f;
+    white-space: nowrap;
+    overflow: hidden;
+    padding: 5px 0;
+}
+
+.license-title {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-weight: bold;
+    font-size: 15px;
+    margin: 12px 0 25px;
+}
+
+.license-title h2 {
+    font-size: 19px;
+    margin: 8px 0;
+    letter-spacing: 2px;
+}
+
+.license-content {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    gap: 25px;
+}
+
+.photo-section {
+    text-align: center;
+}
+
+.photo-placeholder {
+    height: 250px;
+    border: 1px solid #9d906e;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,.15);
+    color: #75694f;
+}
+
+.photo-placeholder span {
+    font-size: 85px;
+}
+
+.photo-placeholder small {
+    letter-spacing: 3px;
+    margin-top: 10px;
+}
+
+.photo-section p {
+    font-size: 11px;
+    font-style: italic;
+}
+
+.details-section {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+}
+
+.detail-line {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    border-bottom: 1px dotted #887b60;
+    padding: 12px 0;
+}
+
+.detail-line span {
+    min-width: 115px;
+}
+
+.detail-line strong {
+    font-weight: bold;
+}
+
+.license-description {
+    margin-top: 25px;
+    line-height: 1.6;
+}
+
+.license-description h3 {
+    text-align: center;
+    font-size: 14px;
+}
+
+.signature {
+    margin-top: 30px;
+    text-align: right;
+    font-style: italic;
+}
+
+.signature small {
+    display: block;
+    font-size: 10px;
+}
+
+.stamp-heading {
+    border-top: 1px dashed #9d906e;
+    margin-top: 25px;
+    padding-top: 18px;
+    text-align: center;
+    font-size: 12px;
+    letter-spacing: 3px;
+}
+
+.final-stamp-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.final-stamp {
+    height: 85px;
+    border: 2px dashed #a69a7e;
+    border-radius: 50%;
+    color: #b3a98f;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(-7deg);
+    font-family: "Courier New", monospace;
+}
+
+.final-stamp b {
+    font-size: 22px;
+}
+
+.final-stamp span {
+    font-size: 8px;
+    text-align: center;
+}
+
+.final-stamp-collected {
+    border: 3px solid #477e9a;
+    color: #477e9a;
+    background: rgba(91,150,175,.12);
+}
+
+.final-wish {
+    background: rgba(255,255,255,.25);
+    border: 1px dashed #a69a7e;
+    padding: 15px;
+    font-family: "Courier New", monospace;
+    line-height: 1.6;
+}
+
+.final-wish h3 {
+    font-size: 13px;
+}
+
+.license-footer {
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin: 20px 0 10px;
+}
+
+.final-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+.final-actions button {
+    background: #345979;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 13px 22px;
+    cursor: pointer;
+}
+
+@media(max-width: 650px) {
+    #finalPassport {
+        padding: 15px;
+    }
+
+    .license-content {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-placeholder {
+        height: 180px;
+    }
+
+    .final-stamp-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .star-border {
+        letter-spacing: 4px;
+        font-size: 16px;
+    }
+}
+
+/* PHOTO UPLOAD */
+
+.passport-editor {
+    background: #fffdf5;
+    border: 1px dashed #9eafba;
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 18px;
+    text-align: center;
+    color: #345979;
+}
+
+.passport-editor label {
+    display: block;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.passport-editor input {
+    display: block;
+    max-width: 100%;
+    margin: 10px auto;
+}
+
+.passport-editor p {
+    font-size: 12px;
+    color: #8296a5;
+}
+
+.photo-placeholder {
+    position: relative;
+    overflow: hidden;
+}
+
+#passportPhoto {
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    inset: 0;
+}
+
+#photoPlaceholder,
+#photoCaption {
+    position: relative;
+    z-index: 1;
+}
+
+/* SIGNATURE */
+
+.signature {
+    margin-top: 25px;
+    text-align: right;
+}
+
+#signatureCanvas {
+    display: block;
+    width: 100%;
+    height: 85px;
+    background: transparent;
+    cursor: crosshair;
+    touch-action: none;
+}
+
+.signature-line {
+    border-bottom: 1px solid #766d5b;
+    width: 100%;
+}
+
+.signature small {
+    display: block;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+#clearSignature {
+    background: #e4edf2;
+    color: #345979;
+    border: 1px solid #a6bdca;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.passport-editor button:hover {
+    opacity: 0.8;
+}
+
+@media(max-width: 600px) {
+    #signatureCanvas {
+        height: 75px;
+    }
+}
+
+/* COMPLETED IMMIGRATION STAMPS */
+
+.final-stamp {
+    position: relative;
+    overflow: visible;
+    transition: 0.3s ease;
+}
+
+/* Stamp yang belum selesai */
+.final-stamp:not(.final-stamp-collected) {
+    opacity: 0.35;
+    filter: grayscale(1);
+}
+
+/* Stamp yang sudah selesai */
+.final-stamp-collected {
+    position: relative;
+    opacity: 1;
+    border: 3px double #315f7b;
+    color: #315f7b;
+    background: rgba(110, 163, 190, 0.15);
+    transform: rotate(-7deg);
+}
+
+/* Cap COMPLETED */
+.final-stamp-collected::after {
+    content: "✓ COMPLETED";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-20deg);
+    background: rgba(255, 253, 245, 0.88);
+    border: 2px solid #315f7b;
+    outline: 1px dashed #315f7b;
+    outline-offset: 3px;
+    color: #315f7b;
+    font-family: "Courier New", monospace;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    padding: 5px 8px;
+    white-space: nowrap;
+    z-index: 5;
+}
+
+/* Efek stamp yang sudah didapat */
+.final-stamp-collected b {
+    font-size: 25px;
+    color: #315f7b;
+}
+
+.final-stamp-collected span {
+    font-weight: bold;
+    color: #315f7b;
+}
+/* COMPACT PASSPORT LAYOUT */
+
+#finalPassport {
+    padding: 12px 24px;
+    border-radius: 5px;
+    border: 2px solid #b9a77f;
+}
+
+/* Bagian judul */
+#finalPassport > .star-border {
+    padding: 0;
+    font-size: 17px;
+}
+
+.license-title {
+    margin: 5px 0 12px;
+    font-size: 13px;
+}
+
+.license-title h2 {
+    font-size: 16px;
+    margin: 4px 0;
+}
+
+/* Foto dan identitas */
+.license-content {
+    gap: 18px;
+}
+
+.photo-placeholder {
+    height: 165px;
+}
+
+.photo-section p {
+    margin: 4px 0;
+    font-size: 10px;
+}
+
+.details-section {
+    font-size: 11px;
+}
+
+.detail-line {
+    padding: 7px 0;
+}
+
+.license-description {
+    margin-top: 12px;
+    line-height: 1.4;
+}
+
+.license-description h3 {
+    margin: 5px 0;
+}
+
+.signature {
+    margin-top: 8px;
+}
+
+#signatureCanvas {
+    height: 55px;
+}
+
+/* Garis sebelum stamp */
+.stamp-heading {
+    margin-top: 12px;
+    padding-top: 10px;
+}
+
+/* Bagian bawah */
+.final-stamp-grid {
+    margin: 14px 0;
+}
+
+.final-wish {
+    padding: 12px;
+}
+
+.license-footer {
+    margin: 12px 0 5px;
+}
+
+/* Pinggiran kartu */
+.final-passport-page {
+    padding-top: 20px;
+}
+/* MAKE MISSION STAMP LABELS BIGGER */
+
+.final-stamp {
+    gap: 5px;
+}
+
+.final-stamp b {
+    font-size: 30px;
+}
+
+.final-stamp span {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    line-height: 1.3;
+    text-align: center;
+}
+
+.final-stamp-collected span {
+    font-size: 12px;
+    font-weight: bold;
+}
+.final-stamp b {
+    display: none;
+}
+
+.final-stamp span {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    line-height: 1.4;
+    text-align: center;
+}
+
+.final-stamp-collected span {
+    font-size: 25px;
+}
+/* REMOVE STAR DECORATIONS */
+
+#finalPassport > .star-border {
+    display: none;
+}
+
+#finalPassport::before {
+    display: none;
+}
+.license-footer small {
+    display: block;
+    margin-top: 8px;
+    font-size: 11px;
+    font-style: italic;
+    letter-spacing: 1px;
+    font-weight: normal;
+}

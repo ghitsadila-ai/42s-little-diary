@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Final Passport | 42's Little Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="final-passport-page">
+
+    <h1 class="final-heading">My Little Travel License ♡</h1>
+    <p class="final-subheading">THREE YEARS OF MEMORIES WITH TWS</p>
+
+    <main class="final-wrapper">
+
+        <!-- PHOTO UPLOAD -->
+        <div class="passport-editor">
+            <label for="photoUpload">📷 UPLOAD YOUR PHOTO</label>
+            <input type="file" id="photoUpload" accept="image/*">
+            <p>Choose your favorite picture!</p>
+        </div>
+
+        <section id="finalPassport">
+
+            <div class="star-border">
+                ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★
+            </div>
+
+            <div class="license-title">
+                PERMANENT LICENSE OF TRAVEL
+                <h2>NO. <span id="finalNumber">42-000000</span></h2>
+            </div>
+
+            <div class="license-content">
+
+                <div class="photo-section">
+
+                    <div class="photo-placeholder">
+                        <img id="passportPhoto" alt="Traveler photo">
+                        <span id="photoPlaceholder">♡</span>
+                        <small id="photoCaption">42'S TRAVELER</small>
+                    </div>
+
+                    <p>Photograph of Authorized Traveler</p>
+
+                </div>
+
+                <div class="details-section">
+
+                    <div class="detail-line">
+                        <span>Issued to</span>
+                        <strong id="finalNickname">YOUR NICKNAME</strong>
+                    </div>
+
+                    <div class="detail-line">
+                        <span>Organization</span>
+                        <strong>42</strong>
+                    </div>
+
+                    <div class="detail-line">
+                        <span>Place of issue</span>
+                        <strong>42'S LITTLE DIARY</strong>
+                    </div>
+
+                    <div class="detail-line">
+                        <span>Date of issue</span>
+                        <strong>THREE YEARS WITH TWS</strong>
+                    </div>
+
+                    <div class="license-description">
+                        <h3>LICENSE OF TRAVEL</h3>
+                        This is to certify that the person named above
+                        is an authorized traveler of 42's Little Diary.
+                        May this journey be filled with unforgettable
+                        memories, music, and happiness with TWS.
+                    </div>
+
+                    <div class="signature">
+                        <canvas id="signatureCanvas"
+                            width="500" height="120"></canvas>
+                        <div class="signature-line"></div>
+                        <small>Signature of Authorized Traveler</small>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="stamp-heading">OFFICIAL JOURNEY STAMPS</div>
+
+            <div class="final-stamp-grid">
+
+                <div class="final-stamp">
+                    <b>01</b>
+                    <span>KNOWLEDGE</span>
+                </div>
+
+                <div class="final-stamp">
+                    <b>02</b>
+                    <span>MELODY TOWN</span>
+                </div>
+
+                <div class="final-stamp">
+                    <b>03</b>
+                    <span>MYSTERY ISLAND</span>
+                </div>
+
+                <div class="final-stamp">
+                    <b>04</b>
+                    <span>LETTER STATION</span>
+                </div>
+
+            </div>
+
+            <div class="final-wish">
+                <h3>A LITTLE WISH FOR TWS</h3>
+                <p id="finalWish">Your little wish will appear here.</p>
+            </div>
+
+            <div class="license-footer">
+    THREE YEARS, COUNTLESS MEMORIES ♡
+    <small>by @shyutherin</small>
+</div>
+
+        </section>
+
+        <!-- SIGNATURE CONTROLS -->
+        <div class="passport-editor signature-editor">
+            <label>✍️ ADD YOUR SIGNATURE</label>
+            <p>Draw your signature in the box above on your passport.</p>
+            <button id="clearSignature" type="button">CLEAR SIGNATURE</button>
+        </div>
+
+        <div class="final-actions">
+            <button id="downloadPassport" type="button">
+                DOWNLOAD MY PASSPORT ↓
+            </button>
+
+            <button id="backToStamps" type="button">
+                ← BACK TO STAMPS
+            </button>
+        </div>
+
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="js/final-passport.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Journey | 42's Little Diary</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="mission-page">
+
+    <main class="diary-card">
+        <p class="small-label">42'S LITTLE DIARY ♡</p>
+        <h1>My Little Journey</h1>
+        <p id="playerGreeting">Hello, 42! ♡</p>
+        <p>Choose your destination and collect your stamps!</p>
+
+        <div class="mission-grid">
+
+            <div class="mission-card">
+                <div class="stamp">01</div>
+                <h2>TWS Knowledge Station</h2>
+                <p>How well do you know TWS?</p>
+                <button class="mission-button" data-mission="1">
+                    START JOURNEY →
+                </button>
+            </div>
+
+            <div class="mission-card">
+                <div class="stamp">02</div>
+                <h2>Melody Town</h2>
+                <p>Can you recognize their songs?</p>
+                <button class="mission-button" data-mission="2">
+                    START JOURNEY →
+                </button>
+            </div>
+
+            <div class="mission-card">
+                <div class="stamp">03</div>
+                <h2>Member Mystery Island</h2>
+                <p>Let's discover fun facts about the members!</p>
+                <button class="mission-button" data-mission="3">
+                    START JOURNEY →
+                </button>
+            </div>
+
+            <div class="mission-card">
+                <div class="stamp">04</div>
+                <h2>Letter Station</h2>
+                <p>Leave a little wish and letter for TWS ♡</p>
+                <button class="mission-button" data-mission="4">
+                    WRITE A LETTER →
+                </button>
+            </div>
+
+        </div>
+
+        <button onclick="window.location.href='passport.html'">
+            ← BACK TO MY PASSPORT
+        </button>
+    </main>
+
+    <script src="js/missions.js"></script>
+</body>
+</html>
